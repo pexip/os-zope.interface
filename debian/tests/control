@@ -1,2 +1,4 @@
-Tests: all-3
-Depends: @
+Tests:
+ all-3,
+Depends:
+ @,

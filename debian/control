@@ -1,20 +1,21 @@
 Source: zope.interface
 Section: zope
-Priority: optional
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Uploaders: Pierre-Elliott Bécue <peb@debian.org>, Colin Watson <cjwatson@debian.org>
-Build-Depends: debhelper-compat (= 13),
-               dh-python,
-               libpython3-all-dev,
-               pybuild-plugin-pyproject,
-               python3-all-dev:any,
-               python3-coverage,
-               python3-pytest,
-               python3-setuptools,
-               python3-zope.event,
-               python3-zope.testing
-Standards-Version: 4.7.0
-Rules-Requires-Root: no
+Uploaders:
+ Pierre-Elliott Bécue <peb@debian.org>,
+ Colin Watson <cjwatson@debian.org>,
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-sequence-python3,
+ libpython3-all-dev,
+ pybuild-plugin-pyproject,
+ python3-all-dev:any,
+ python3-coverage <!nocheck>,
+ python3-pytest <!nocheck>,
+ python3-setuptools,
+ python3-zope.event <!nocheck>,
+ python3-zope.testing <!nocheck>,
+Standards-Version: 4.7.4
 Homepage: https://github.com/zopefoundation/zope.interface
 Vcs-Browser: https://salsa.debian.org/python-team/packages/zope.interface
 Vcs-Git: https://salsa.debian.org/python-team/packages/zope.interface.git
@@ -22,8 +23,13 @@ Testsuite: autopkgtest-pkg-pybuild
 
 Package: python3-zope.interface
 Architecture: any
-Depends: ${misc:Depends}, ${python3:Depends}, ${shlibs:Depends}
-Provides: python3-zope, ${python3:Provides}
+Depends:
+ ${misc:Depends},
+ ${python3:Depends},
+ ${shlibs:Depends},
+Provides:
+ python3-zope,
+ ${python3:Provides},
 Description: Interfaces for Python3
  This package provides an implementation of object interfaces for Python.
  Interfaces are a mechanism for labeling objects as conforming to a given API
