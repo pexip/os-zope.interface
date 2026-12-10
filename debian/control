@@ -20,7 +20,7 @@ Homepage: https://github.com/zopefoundation/zope.interface
 Vcs-Browser: https://salsa.debian.org/python-team/packages/zope.interface
 Vcs-Git: https://salsa.debian.org/python-team/packages/zope.interface.git
 Testsuite: autopkgtest-pkg-pybuild
-XS-Pexip-Upstream: http://deb.debian.org/debian/ trixie
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: python3-zope.interface
 Architecture: any
