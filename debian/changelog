@@ -1,6 +1,7 @@
 zope.interface (8.7-1+deb14u0+pexip25u1) pexip-trixie; urgency=medium
 
   * New upstream release
+  * d/p: remove unknown classifiers
 
  -- Huw Jones <huw@pexip.com>  Thu, 10 Dec 2026 12:10:40 +0000
 
