@@ -1,8 +1,8 @@
-# Generated from:
-# https://github.com/zopefoundation/meta/tree/master/config/c-code
+# Generated with zope.meta (https://zopemeta.readthedocs.io/) from:
+# https://github.com/zopefoundation/meta/tree/master/src/zope/meta/c-code
 [meta]
 template = "c-code"
-commit-id = "baf6089f"
+commit-id = "122b0f45"
 
 [python]
 with-pypy = true
@@ -11,19 +11,20 @@ with-windows = true
 with-future-python = true
 with-docs = true
 with-macos = false
+with-free-threaded-python = true
 
 [tox]
 use-flake8 = true
 testenv-commands = [
     "pip install -U -e .[test]",
-    "coverage run -p -m unittest discover -s src {posargs}",
+    "coverage run -p -m unittest discover -s src/zope {posargs}",
     ]
 testenv-setenv = [
     "ZOPE_INTERFACE_STRICT_IRO=1",
     ]
 coverage-command = "coverage combine"
 coverage-additional = [
-    "depends = py38,py38-pure,py39,py39-pure,py310,py310-pure,py311,py311-pure,py312,py312-pure,py313,py313-pure,pypy3,docs",
+    "depends = py311,py311-pure,py312,py312-pure,py313,py313-pure,py314,py314-pure,py315,py315-pure,pypy3,docs",
     "parallel_show_output = true",
     ]
 
@@ -58,7 +59,11 @@ additional-ignores = [
     "docs/_build/doctest/output.txt",
     "docs/_build/html/_sources/*",
     "docs/_build/html/_sources/api/*",
+    "docs/_build/html/_static/scripts/*",
     ]
+
+[coverage-run]
+source = "src/zope"
 
 [github-actions]
 additional-install = [
@@ -73,15 +78,15 @@ additional-install = [
     "    # Unzip into src/ so that testrunner can find the .so files",
     "    # when we ask it to load tests from that directory. This",
     "    # might also save some build time?",
-    "    unzip -n dist/zope.interface-*whl -d src",
+    "    unzip -n dist/zope_interface-*whl -d src",
     "    pip install -U -e .[test]",
     "- name: Run tests with C extensions",
     "  if: ${{ !startsWith(matrix.python-version, 'pypy') }}",
     "  run: |",
-    "    coverage run -p -m unittest discover -s src",
+    "    coverage run -p -m unittest discover -s src/zope",
     "- name: Run tests without C extensions",
     "  run: |",
-    "    coverage run -p -m unittest discover -s src",
+    "    coverage run -p -m unittest discover -s src/zope",
     "  env:",
     "    PURE_PYTHON: 1",
     "- name: Report Coverage",

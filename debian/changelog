@@ -1,3 +1,94 @@
+zope.interface (8.7-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Colin Watson <cjwatson@debian.org>  Thu, 22 Oct 2026 18:10:49 +0100
+
+zope.interface (8.6-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Colin Watson <cjwatson@debian.org>  Mon, 24 Aug 2026 11:12:01 +0100
+
+zope.interface (8.5-3) unstable; urgency=medium
+
+  * Team Upload
+  * Mark python3-coverage & python3-zope.event as <!nocheck>
+
+ -- Alexandre Detiste <tchet@debian.org>  Wed, 01 Jul 2026 08:17:28 +0200
+
+zope.interface (8.5-2) unstable; urgency=medium
+
+  * Team Upload
+  * Salsa CI: test !nocheck & !nodoc profiles
+  * Mark python3-pytest & python3-zope.testing as <!nocheck>
+  * Set upstream metadata fields: Documentation.
+
+ -- Alexandre Detiste <tchet@debian.org>  Wed, 24 Jun 2026 12:33:36 +0200
+
+zope.interface (8.5-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Colin Watson <cjwatson@debian.org>  Sun, 31 May 2026 13:12:23 +0100
+
+zope.interface (8.4-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Colin Watson <cjwatson@debian.org>  Wed, 06 May 2026 14:37:49 +0100
+
+zope.interface (8.3-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Drop "Priority: optional", default as of dpkg-dev 1.22.13.
+  * Standards-Version: 4.7.4.
+
+ -- Colin Watson <cjwatson@debian.org>  Sun, 12 Apr 2026 11:39:27 +0100
+
+zope.interface (8.2-1) unstable; urgency=medium
+
+  * New upstream release:
+    - Ignore ``__annotate_func__`` added in Python 3.14b1 (closes:
+      #1123258).
+
+ -- Colin Watson <cjwatson@debian.org>  Fri, 09 Jan 2026 12:10:55 +0000
+
+zope.interface (8.1.1-1) unstable; urgency=medium
+
+  * d/watch:
+    - Upgrade to v5.
+    - Exclude pre-releases.
+  * New upstream release.
+  * Drop "Rules-Requires-Root: no", default as of dpkg-dev 1.22.13.
+
+ -- Colin Watson <cjwatson@debian.org>  Thu, 01 Jan 2026 18:46:29 +0000
+
+zope.interface (8.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Colin Watson <cjwatson@debian.org>  Tue, 11 Nov 2025 10:17:37 +0000
+
+zope.interface (8.0.1-1) unstable; urgency=medium
+
+  [ Alexandre Detiste ]
+  * Remove Breaks/Replaces for old python3-zope.interface-dbg package.
+
+  [ Colin Watson ]
+  * New upstream release:
+    - Remove run-time dependency on setuptools (closes: #1084013).
+
+ -- Colin Watson <cjwatson@debian.org>  Fri, 26 Sep 2025 10:42:58 +0100
+
+zope.interface (8.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Use dh-sequence-python3.
+  * Standards-Version: 4.7.2.
+
+ -- Colin Watson <cjwatson@debian.org>  Thu, 18 Sep 2025 16:44:37 +0100
+
 zope.interface (7.2-1+pexip25u2) pexip-trixie; urgency=medium
 
   * Trixie build for product distribution

@@ -1,5 +1,6 @@
 ---
 Bug-Database: https://github.com/zopefoundation/zope.interface/issues
 Bug-Submit: https://github.com/zopefoundation/zope.interface/issues/new
+Documentation: https://zopeinterface.readthedocs.io
 Repository: https://github.com/zopefoundation/zope.interface.git
 Repository-Browse: https://github.com/zopefoundation/zope.interface
